@@ -1,0 +1,13 @@
+<main class="app-shell">
+  <header>
+    <h1>{{ title }}</h1>
+    <nav>
+      <a routerLink="/oauth" routerLinkActive="active">OAuth</a>
+      <a routerLink="/operation-test" routerLinkActive="active">Operation Test</a>
+    </nav>
+  </header>
+
+  <section class="page">
+    <router-outlet></router-outlet>
+  </section>
+</main>

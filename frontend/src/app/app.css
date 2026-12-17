@@ -1,0 +1,44 @@
+:host {
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.app-shell {
+  width: min(80vw, 140rem);
+  max-width: min(80vw, 140rem);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+@media (max-width: 1200px) {
+  .app-shell {
+    width: calc(100vw - 2rem);
+    max-width: calc(100vw - 2rem);
+  }
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #d1d5db;
+  margin-bottom: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a.active {
+  font-weight: 700;
+}
+
+.page {
+  padding-top: 0.5rem;
+}

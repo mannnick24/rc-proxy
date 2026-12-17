@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "RProxy",
+            "cwd": "${workspaceFolder}",
+            "runtimeArgs": [
+                "-r",
+                "ts-node/register/transpile-only"
+            ],
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/src/server.ts",
+            "console": "integratedTerminal",
+            "outputCapture": "std",
+            "env": {
+                "ID": "1",
+                "PORT": "2468",
+                "ADMIN_PORT": "2469",
+                "DB_HOST_1": "${env:CC_DB_2}",
+                "DB_HOST_2": "${env:CC_DB_1}",
+                "RC_BUBBLE_WS_URL": "https://api.dev-eu.redcactus.cloud/v1/websockets/endpoint",
+                "RC_DUMMY_TOKEN": "dummyToken",
+                "RC_DEFAULT_ORG_ID": "defaultOrgId",
+                "TEST_OAUTH_CLIENT_ID": "2e1480b5-6ca9-4c09-84bc-9eb88f24d1b5",
+                "TEST_OAUTH_CLIENT_SECRET": "c168d3f5-218d-4238-b4af-74a1d1a3c853",
+                "TEST_OAUTH_SCOPE_INFO": "all",
+                "TEST_OAUTH_REDIRECT_URI": "https://nm-p1-1/rcpadmin/oauth/callback",
+                "TEST_OAUTH_PROVIDER_ENDPOINT": "https://portal.dev-eu.redcactus.cloud",
+                "LOG_DETAIL": "debug",
+                "LOGGING_LEVELS": "{\"\":\"debug\",\"msg.cache\":\"debug\",\"msg.rcproxy\":\"debug\"}",
+                "PM2": "false"
+            }
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Frontend Webapp",
+            "url": "http://localhost:4200",
+            "webRoot": "${workspaceFolder}/frontend"
+        }
+    ]
+}
